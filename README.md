@@ -4,6 +4,8 @@
 
 🇫🇷 Espace client bancaire : connexion et profil, avec React et Redux.
 
+<p dir="rtl">🇸🇦 مساحة عملاء بنك: تسجيل الدخول والملف الشخصي، باستخدام React وRedux.</p>
+
 ## Features
 
 - Sign-in with a token
